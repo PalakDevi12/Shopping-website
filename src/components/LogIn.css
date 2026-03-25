@@ -1,0 +1,81 @@
+/* Login.css */
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #d8cfc4, #f3eee9);
+  min-height: 90vh;
+  padding: 20px;
+}
+.body{
+    background-image: url('image/shoes.avif');
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  background-color: beige;
+  box-shadow: 0 0 15px rgba(70, 59, 59, 0.5);
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.login-title {
+  text-align: center;
+  color: rgb(70, 59, 59);
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  animation: blink 1.5s infinite; /* 🔥 blinking animation */
+}
+
+label {
+  color: rgb(70, 59, 59);
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+input {
+  border: none;
+  background-color: rgba(46, 29, 29, 0.6);
+  color: beige;
+  border-radius: 5px;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(70, 59, 59, 0.8);
+}
+
+.submit-btn {
+  background-color: rgb(70, 59, 59);
+  color: white;
+  padding: 10px;
+  width: 40%;
+  align-self: center;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  animation: blink 2s infinite; /* 🔥 blinking button */
+  transition: transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: rgb(90, 70, 70);
+  transform: scale(1.05);
+}
+
+/* ✨ Blinking Effect Animation */
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}

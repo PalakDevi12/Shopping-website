@@ -1,0 +1,66 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.contact-header {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f8f9fa;
+}
+
+.contact-header h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #001f3f;
+}
+
+.contact-header p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 50px 20px;
+}
+
+/* Info Boxes */
+.info-box {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.info-box h5 {
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 1.1rem;
+}
+.btn{
+    background-color:#001f3f;
+    color: #fff;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .contact-header {
+    padding: 30px 15px;
+  }
+  .contact-header h1 {
+    font-size: 1.8rem;
+  }
+  .contact-section {
+    padding: 30px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}

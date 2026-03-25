@@ -1,0 +1,16 @@
+.Home-text{
+       color: #001f3f;
+       font-size: 30px;
+       margin-left: 80px;
+}
+.Home-btn{
+    background-color:#001f3f;
+    color: white;
+    border-radius: 10px;
+    margin-left: 80px;
+    margin-bottom: 30px;
+}
+.home{
+        text-decoration: none;
+color: white;
+}
